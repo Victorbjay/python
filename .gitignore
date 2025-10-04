@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit cache
+.streamlit/
+
+# Data files
+data/metadata.csv
